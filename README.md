@@ -1,0 +1,42 @@
+# Registro de personas (Android)
+
+**Materia**: Lenguajes de Programación | **Periodo**: 2026-2 | **Estado**: Completado
+
+## Capturas / Demo
+
+![Vista principal](docs/screenshots/main.png)
+
+## Funcionalidad
+
+- [x] Formulario, conexión a SQLite y tabla dinámica [Commit](https://github.com/AlexGamerylo/Miprimeractivity/commit/2738338)
+- [x] CRUD en la pantalla principal y listado en tabla [Commit](https://github.com/AlexGamerylo/Miprimeractivity/commit/18878e1)
+- [x] Eliminar registros y métodos auxiliares [Commit](https://github.com/AlexGamerylo/Miprimeractivity/commit/0678a21)
+
+## Tecnologías
+
+`Java` | `Android SDK` | `SQLite` | `Gradle`
+
+## Ejecución
+
+```bash
+git clone https://github.com/AlexGamerylo/Miprimeractivity.git
+# abrir la carpeta en Android Studio
+# ejecutar en un emulador o celular con Android 7.0 (API 24) o superior
+./gradlew installDebug
+```
+
+## Métricas de Progreso
+
+| Indicador | Valor |
+|---|---|
+| Commits totales | 5 |
+| Issues/PRs fusionados | 1/1 |
+| Cobertura de pruebas | 0 % |
+| Última actualización | 2026-12-10 |
+
+## Reflexión y Aprendizajes
+
+- Habilidades desarrolladas: crear activities, enlazar botones con métodos y guardar datos en SQLite.
+- Qué funcionó bien: centralizar la base de datos en `FeedReaderDbHelper` y el esquema en `FeedReaderContract`.
+- Qué se podría mejorar: validar campos vacíos antes de guardar y usar un `RecyclerView` para el listado.
+- Conceptos clave aplicados de la materia: lenguaje compilado a bytecode (Java), programación orientada a objetos y eventos.
