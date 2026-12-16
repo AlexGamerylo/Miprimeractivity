@@ -10,6 +10,10 @@ import android.widget.TextView;
 
 import java.util.ArrayList;
 
+/**
+ * Arma un TableLayout desde código: una fila de cabecera y una fila por registro,
+ * con colores alternos para que se lea mejor.
+ */
 public class DynamicTable {
     private static final int COLOR_CABECERA = Color.parseColor("#1A237E");
     private static final int COLOR_FILA_PAR = Color.parseColor("#FFFFFF");
@@ -44,6 +48,7 @@ public class DynamicTable {
         celda.setPadding(24, 16, 24, 16);
     }
 
+    /** Agrega la fila de títulos. Se llama después de setCabecera(). */
     public void crearCabecera() {
         nuevaFila();
         for (String titulo : cabecera) {
@@ -58,6 +63,7 @@ public class DynamicTable {
         tabla.addView(fila);
     }
 
+    /** Agrega una fila por cada registro de setDatos(). */
     public void crearFilas() {
         int numeroFila = 0;
         for (String[] datosfila : datos) {

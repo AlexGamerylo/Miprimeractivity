@@ -2,6 +2,10 @@ package com.example.miprimeractivity.conexiondb;
 
 import android.provider.BaseColumns;
 
+/**
+ * Nombres de la tabla y columnas, y las sentencias SQL para crearla y borrarla.
+ * El constructor es privado porque la clase solo guarda constantes.
+ */
 public class FeedReaderContract {
     private FeedReaderContract() {}
     public static class FeedEntry implements BaseColumns {

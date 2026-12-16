@@ -15,6 +15,10 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.example.miprimeractivity.conexiondb.FeedReaderContract;
 import com.example.miprimeractivity.conexiondb.FeedReaderDbHelper;
 
+/**
+ * Pantalla principal: formulario para guardar, buscar, actualizar y eliminar personas en SQLite.
+ * Los métodos públicos se enlazan a los botones con android:onClick en activity_main.xml.
+ */
 public class MainActivity extends AppCompatActivity {
     private EditText txtid;
     private EditText txtnombre;
@@ -37,11 +41,12 @@ public class MainActivity extends AppCompatActivity {
         dbHelper.close();super.onDestroy();
     }
 
+    /** Abre la pantalla con la tabla de todas las personas. */
     public void Listar(View vista) {
         startActivity(new Intent(this, ATlistaso.class));
     }
 
-    // ---------- CREATE ----------
+    /** Inserta la persona y muestra en el campo Id la clave que le asignó SQLite. */
     public void Guardar(View vista) {
         String nombre = txtnombre.getText().toString().trim();
         String apellido = txtapellido.getText().toString().trim();
@@ -62,7 +67,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    // ---------- READ ----------
+    /** Busca por Id y llena el formulario con los datos encontrados. */
     public void Buscar(View vista) {
         String id = leerId();
         if (id == null) return;
@@ -98,7 +103,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    // ---------- UPDATE ----------
+    /** Cambia el nombre y el apellido de la persona con el Id escrito. */
     public void Actualizar(View vista) {
         String id = leerId();
         if (id == null) return;
@@ -124,7 +129,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    // ---------- DELETE ----------
+    /** Borra la persona con el Id escrito y limpia el formulario. */
     public void Eliminar(View vista) {
         String id = leerId();
         if (id == null) return;
