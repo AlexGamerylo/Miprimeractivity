@@ -16,6 +16,7 @@ import com.example.miprimeractivity.conexiondb.FeedReaderDbHelper;
 
 import java.util.ArrayList;
 
+/** Pantalla que muestra en una tabla todas las personas guardadas. */
 public class ATlistaso extends AppCompatActivity {
     private final String[] cabecera = {"Id", "Nombre", "Apellido"};
     private final ArrayList<String[]> datos = new ArrayList<>();
@@ -73,5 +74,6 @@ public class ATlistaso extends AppCompatActivity {
             }
         }
     }
+    /** Vuelve a la pantalla principal (botón Regresar). */
     public void Regresar(View vista){finish();}
 }
