@@ -1,4 +1,4 @@
-# Registro de personas (Android)
+# Registro de personas en Android
 
 Área/Categoría: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
 
@@ -8,13 +8,13 @@
 
 ## Capturas / Demo
 
-![Vista principal](docs/screenshots/main.png)
+![Búsqueda por Id y listado de personas guardadas en SQLite](docs/screenshots/main.png)
 
 ## Funcionalidad
 
-- [x] Formulario, conexión a SQLite y tabla dinámica [Commit](https://github.com/AlexGamerylo/Miprimeractivity/commit/2738338)
-- [x] CRUD en la pantalla principal y listado en tabla [Commit](https://github.com/AlexGamerylo/Miprimeractivity/commit/18878e1)
-- [x] Eliminar registros y métodos auxiliares [Commit](https://github.com/AlexGamerylo/Miprimeractivity/commit/0678a21)
+- [x] Formulario, conexión a SQLite y tabla dinámica [Commit](https://github.com/AlexGamerylo/registro-personas-android/commit/2738338)
+- [x] CRUD en la pantalla principal y listado en tabla [Commit](https://github.com/AlexGamerylo/registro-personas-android/commit/18878e1)
+- [x] Eliminar registros y métodos auxiliares [Commit](https://github.com/AlexGamerylo/registro-personas-android/commit/0678a21)
 
 ## Tecnologías
 
@@ -23,7 +23,7 @@
 ## Ejecución
 
 ```bash
-git clone https://github.com/AlexGamerylo/Miprimeractivity.git
+git clone https://github.com/AlexGamerylo/registro-personas-android.git
 # abrir la carpeta en Android Studio
 # ejecutar en un emulador o celular con Android 7.0 (API 24) o superior
 ./gradlew installDebug
